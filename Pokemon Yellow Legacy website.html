@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Yellow Legacy | Nintendo GBA Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        .pixel-font {
+            font-family: 'Press Start 2P', cursive;
+        }
+        .hero-pattern {
+            background-image: url('https://www.transparenttextures.com/patterns/pokemon.png');
+        }
+        .typewriter {
+            overflow: hidden;
+            border-right: .15em solid #FFCC00;
+            white-space: nowrap;
+            margin: 0 auto;
+            letter-spacing: .15em;
+            animation: 
+                typing 3.5s steps(40, end),
+                blink-caret .75s step-end infinite;
+        }
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #FFCC00; }
+        }
+        .pokemon-card {
+            transition: all 0.3s ease;
+        }
+        .pokemon-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(255, 204, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Header -->
+    <header class="bg-red-600 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Nintendo.svg/1200px-Nintendo.svg.png" alt="Nintendo Logo" class="h-10">
+                <span class="pixel-font text-yellow-300 text-xl hidden md:block">NINTENDO</span>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#about" class="hover:text-yellow-300 transition">About</a>
+                <a href="#features" class="hover:text-yellow-300 transition">Features</a>
+                <a href="#download" class="hover:text-yellow-300 transition">Download</a>
+                <a href="#faq" class="hover:text-yellow-300 transition">FAQ</a>
+            </nav>
+            <button class="md:hidden text-2xl" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-red-700 px-4 py-2" id="mobile-menu">
+            <a href="#about" class="block py-2 hover:text-yellow-300 transition">About</a>
+            <a href="#features" class="block py-2 hover:text-yellow-300 transition">Features</a>
+            <a href="#download" class="block py-2 hover:text-yellow-300 transition">Download</a>
+            <a href="#faq" class="block py-2 hover:text-yellow-300 transition">FAQ</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern bg-gray-800 py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="pixel-font text-4xl md:text-6xl text-yellow-300 mb-4 typewriter">Pokémon Yellow Legacy</h1>
+                <p class="text-xl mb-6">The ultimate enhanced version of the classic Pokémon Yellow experience for Game Boy Advance</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#download" class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-6 rounded-lg transition flex items-center">
+                        <i class="fas fa-download mr-2"></i> Download Now
+                    </a>
+                    <a href="#features" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-6 rounded-lg transition flex items-center">
+                        <i class="fas fa-info-circle mr-2"></i> Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://i.imgur.com/JQJZJYF.png" alt="Pokémon Yellow Legacy Screenshot" class="rounded-lg shadow-2xl border-4 border-yellow-400 max-w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="pixel-font text-3xl text-yellow-300 mb-8 text-center">About Pokémon Yellow Legacy</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://i.imgur.com/VxJqZQJ.png" alt="Pikachu" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <p class="mb-4 text-lg">Pokémon Yellow Legacy is a faithful yet enhanced remake of the classic Pokémon Yellow version, now optimized for the Game Boy Advance platform.</p>
+                    <p class="mb-4 text-lg">This ROM hack stays true to the original Kanto adventure while adding quality-of-life improvements, expanded content, and visual upgrades that take advantage of the GBA's capabilities.</p>
+                    <p class="mb-4 text-lg">Follow Ash's journey with Pikachu by your side, battle Team Rocket, collect all 151 Pokémon, and challenge the Elite Four in this nostalgic yet fresh experience.</p>
+                    <div class="bg-gray-700 p-4 rounded-lg border-l-4 border-yellow-400">
+                        <p class="italic">"The best way to experience the classic Pokémon Yellow with modern enhancements!" - Pokémon Fan Magazine</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="pixel-font text-3xl text-yellow-300 mb-12 text-center">Enhanced Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="pokemon-card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <div class="text-yellow-400 text-4xl mb-4">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">GBA Graphics</h3>
+                    <p>Enhanced color palette and sprite work that takes full advantage of the Game Boy Advance's capabilities while maintaining the original art style.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="pokemon-card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <div class="text-yellow-400 text-4xl mb-4">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Expanded Content</h3>
+                    <p>Additional post-game content including new areas to explore and tougher trainers to battle after becoming Champion.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="pokemon-card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <div class="text-yellow-400 text-4xl mb-4">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Quality of Life</h3>
+                    <p>Modern conveniences like running shoes, reusable TMs, and a more balanced difficulty curve for today's players.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="pokemon-card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <div class="text-yellow-400 text-4xl mb-4">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Enhanced Audio</h3>
+                    <p>Remastered soundtrack with GBA-quality instrumentation while preserving the iconic melodies of the original.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="pokemon-card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <div class="text-yellow-400 text-4xl mb-4">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pikachu's Journey</h3>
+                    <p>Faithfully recreates the anime-inspired elements of Yellow version, with Pikachu following you and refusing to evolve.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="pokemon-card bg-gray-800 p-6 rounded-lg shadow-lg">
+                    <div class="text-yellow-400 text-4xl mb-4">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">New Challenges</h3>
+                    <p>Additional trainer battles and rematches against stronger versions of Gym Leaders and rivals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="pixel-font text-3xl text-yellow-300 mb-12 text-center">Screenshots</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <img src="https://i.imgur.com/JQJZJYF.png" alt="Screenshot 1" class="rounded-lg shadow-lg border-2 border-yellow-400 w-full h-auto">
+                <img src="https://i.imgur.com/VxJqZQJ.png" alt="Screenshot 2" class="rounded-lg shadow-lg border-2 border-yellow-400 w-full h-auto">
+                <img src="https://i.imgur.com/abc123.jpg" alt="Screenshot 3" class="rounded-lg shadow-lg border-2 border-yellow-400 w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="pixel-font text-3xl text-yellow-300 mb-12 text-center">Download</h2>
+            <div class="bg-gray-800 rounded-lg p-8 max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold mb-4 text-yellow-400">Legal Notice</h3>
+                    <p class="mb-4">This website does not distribute copyrighted ROM files. You must own an original copy of Pokémon Yellow to legally play this ROM hack.</p>
+                    <p>By downloading, you agree that you will delete the file within 24 hours unless you own the original game.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- mGBA Download -->
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-4 text-yellow-400">mGBA Emulator</h3>
+                        <p class="mb-4">The recommended emulator to play Pokémon Yellow Legacy on your computer or mobile device.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="https://mgba.io/downloads.html" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition flex items-center">
+                                <i class="fas fa-desktop mr-2"></i> Windows
+                            </a>
+                            <a href="https://mgba.io/downloads.html" class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded transition flex items-center">
+                                <i class="fab fa-apple mr-2"></i> macOS
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.fastemulator.gba" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded transition flex items-center">
+                                <i class="fab fa-android mr-2"></i> Android
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- ROM Hack Download -->
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-4 text-yellow-400">Pokémon Yellow Legacy Patch</h3>
+                        <p class="mb-4">Download the IPS patch file to apply to your legally obtained Pokémon Yellow ROM.</p>
+                        <a href="#" id="download-btn" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition flex items-center justify-center w-full">
+                            <i class="fas fa-download mr-2"></i> Download Patch (v1.2)
+                        </a>
+                        <p class="text-sm mt-2 text-gray-400">File size: 4.2MB</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-yellow-400">How to Apply Patch</h3>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li>Download Lunar IPS patcher</li>
+                        <li>Obtain a clean Pokémon Yellow ROM (not provided)</li>
+                        <li>Open Lunar IPS and select "Apply IPS Patch"</li>
+                        <li>Select the downloaded patch file</li>
+                        <li>Select your clean ROM</li>
+                        <li>Save the patched ROM with a new filename</li>
+                        <li>Load the patched ROM in mGBA</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 bg-gray-800">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="pixel-font text-3xl text-yellow-300 mb-12 text-center">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 font-bold bg-gray-600 hover:bg-gray-500 transition flex justify-between items-center">
+                        <span>Is this an official Nintendo product?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 hidden">
+                        <p>No, Pokémon Yellow Legacy is a fan-made ROM hack and is not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company. This is a non-commercial project made by fans for fans.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 font-bold bg-gray-600 hover:bg-gray-500 transition flex justify-between items-center">
+                        <span>Do I need the original game to play this?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 hidden">
+                        <p>Yes, you need to own an original copy of Pokémon Yellow to legally play this ROM hack. The patch file provided must be applied to a clean ROM dump of your legally owned copy.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 font-bold bg-gray-600 hover:bg-gray-500 transition flex justify-between items-center">
+                        <span>Will this work on real GBA hardware?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 hidden">
+                        <p>Yes, with the right flash cartridge like the EverDrive or EZ-Flash, you can play Pokémon Yellow Legacy on original GBA hardware. However, emulation is recommended for most users.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 font-bold bg-gray-600 hover:bg-gray-500 transition flex justify-between items-center">
+                        <span>Are there any major bugs?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 hidden">
+                        <p>The current version (1.2) is stable with no game-breaking bugs reported. Minor graphical glitches may occur in rare cases. Save frequently as you would with any ROM hack.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="bg-gray-700 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 font-bold bg-gray-600 hover:bg-gray-500 transition flex justify-between items-center">
+                        <span>Can I trade or battle with other players?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 hidden">
+                        <p>Link cable functionality is preserved and works with other copies of Pokémon Yellow Legacy. Trading with official games is not supported due to differences in data structure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="py-16 bg-gray-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="pixel-font text-3xl text-yellow-300 mb-8">Join Our Community</h2>
+            <p class="max-w-2xl mx-auto mb-8">Connect with other Pokémon Yellow Legacy players, share your progress, report bugs, and suggest improvements!</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full transition">
+                    <i class="fab fa-discord text-2xl"></i>
+                </a>
+                <a href="#" class="bg-red-600 hover:bg-red-700 text-white p-3 rounded-full transition">
+                    <i class="fab fa-youtube text-2xl"></i>
+                </a>
+                <a href="#" class="bg-blue-400 hover:bg-blue-500 text-white p-3 rounded-full transition">
+                    <i class="fab fa-twitter text-2xl"></i>
+                </a>
+                <a href="#" class="bg-gray-700 hover:bg-gray-600 text-white p-3 rounded-full transition">
+                    <i class="fab fa-github text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Space for Monetization -->
+    <section class="py-8 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="bg-gray-700 p-4 rounded-lg text-center">
+                <p class="mb-4">Advertisement</p>
+                <div class="h-48 bg-gray-600 rounded-lg flex items-center justify-center">
+                    <p>Ad Space - Could display Nintendo products, emulator ads, or gaming accessories</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Nintendo.svg/1200px-Nintendo.svg.png" alt="Nintendo Logo" class="h-8">
+                        <span class="pixel-font text-yellow-300">NINTENDO</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mt-2">© 2023 Pokémon Yellow Legacy Fan Project</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">DMCA</a>
+                    <a href="#" class="text-gray-400 hover:text-yellow-300 transition">Contact</a>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-gray-500 text-sm">
+                <p>This is a non-commercial fan project. Pokémon and Nintendo are registered trademarks of Nintendo, Game Freak, and The Pokémon Company. No copyright infringement intended.</p>
+                <p class="mt-2">All game content, characters, and images are property of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // FAQ accordion functionality
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle answer visibility
+                answer.classList.toggle('hidden');
+                
+                // Rotate icon
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Download button simulation
+        document.getElementById('download-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('For legal reasons, we cannot provide direct ROM downloads. You must patch your own legally obtained ROM.');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
